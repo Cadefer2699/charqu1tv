@@ -1,0 +1,70 @@
+{
+  "project_info": {
+    "project_number": "193933707768",
+    "project_id": "charqui-tv",
+    "storage_bucket": "charqui-tv.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:193933707768:android:eb1eb81fa6cf04e535ae0d",
+        "android_client_info": {
+          "package_name": "com.charquitv.charquitv"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "193933707768-0le88g2t3dveapijce2dv5k3g9gqfli0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.charquitv.charquitv",
+            "certificate_hash": "4bab7d19631bf24682e4d1b3c051eee0214489e3"
+          }
+        },
+        {
+          "client_id": "193933707768-58t8qppqnol4rg7hnfq8tqguc7mbmbjk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.charquitv.charquitv",
+            "certificate_hash": "6c59f18e11f848c7fb92cb6ea0b00ed4c2bb4087"
+          }
+        },
+        {
+          "client_id": "193933707768-jjie1iqcd38mf0ieojs2db3nvpc2vcfa.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.charquitv.charquitv",
+            "certificate_hash": "612aac77968f2b332864f23bfdfdb02fcb240dea"
+          }
+        },
+        {
+          "client_id": "193933707768-jee8e3deh2kg82nfn55377v49rqr6kqo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3ZXsxIzmX9DjddGMP2_IT0WoL_wHwSfM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "193933707768-jee8e3deh2kg82nfn55377v49rqr6kqo.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "193933707768-d3ldl8hvjg32jquslggo604ms4adf8pr.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.iqonic.streamitlaravel"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
